@@ -1,0 +1,17 @@
+{
+    "name": "danish/todolist",
+    "description": "App Todolist",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Danish\\Todolist\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ahmad Danish",
+            "email": "ahmad56danish@gmail.com"
+        }
+    ],
+    "require": {}
+}
