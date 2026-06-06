@@ -1,7 +1,7 @@
 <?php
 
 use Danish\Todolist\App\Router;
-use Danish\Todolist\Controller\Home\HomeControllerPublic;
+use Danish\Todolist\Controller\Public\HomeController;
 use Danish\Todolist\Controller\TestRegexController;
 use Danish\Todolist\Middleware\AuthMiddleware;
 
@@ -12,8 +12,8 @@ Router::add("GET", "/regex/([0-9a-zA-Z]*)/categories/([0-9a-zA-Z]*)", TestRegexC
 Router::add("GET", "/regex/([0-9a-zA-Z]*)", TestRegexController::class, "twoParams");
 
 // public
-Router::add("GET", "/", HomeControllerPublic::class, "index");
-Router::add("GET", "/about", HomeControllerPublic::class, "about", [AuthMiddleware::class]);
+Router::add("GET", "/", HomeController::class, "index");
+Router::add("GET", "/about", HomeController::class, "about", [AuthMiddleware::class]);
 
 // users
 Router::run();

@@ -1,10 +1,10 @@
 <?php
 
-namespace Danish\Todolist\Controller\Home;
+namespace Danish\Todolist\Controller\Public;
 
 use Danish\Todolist\App\View;
 
-class HomeControllerPublic
+class HomeController
 {
     function index()
     {
@@ -15,7 +15,7 @@ class HomeControllerPublic
 
         // require __DIR__ . "/../../View/Public/Home/index.php";
 
-        View::render("Public/Home/index", $model);
+        View::render("Public/home", $model);
     }
     function about()
     {
